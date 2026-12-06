@@ -19,19 +19,24 @@ AllowedWebsites=https://contest.helium.icpcmexico.org/codefem-2026|boca.icpcmexi
 AllowUsbStorage=true
 AvailableSoftware=debuggers/ddd|debuggers/gdb|debuggers/valgrind|debuggers/visualvm|internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/python3|langs/ruby|tools/byobu|tools/konsole|tools/make|programming/atom|programming/codeblocks|programming/eclipse|programming/emacs|programming/geany|programming/joe|programming/kate|programming/kdevelop|programming/neovim|programming/sublime|programming/gvim|programming/vim|programming/vscode|programming/vsc-cpp-compile-run|programming/vsc-cpptools|programming/vsc-makefile-tools|
 Bookmarks={Server^https://cpcjudge.com/}|{omegaUp^https://omegaup.com/}|{MOJ^https://icpc-latam-br-fp-2026.moj.naquadah.com.br}|{BOCA^https://boca.icpcmexico.org}|{Helium^https://contest.helium.icpcmexico.org/codefem-2026}
-Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/edificioB_concurso.jpg
-WallpaperSha256=79365a1d0d9e1a95d4665077e47400353fed3ac7927a644d0574ee11569a3af4
+Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/Oto%C3%B1oCPC.png
+WallpaperSha256=d458d2b8c8088f417064a470274eede75913c91dd087f90e27e5e68a3c15f7df
 
 [Contest]
 AllowedWebsites=cdnjs.cloudflare.com|cpcjudge.com|maxcdn.bootstrapcdn.com|samhebert.net|cdnjs.cloudflare.com|ide.usaco.guide|www.onlinegdb.com|es.cppreference.com|static.cloudflareinsights.com|assets.onedollarstats.com|www.googletagmanager.com|github.com/cpinitiative/ide/|challenges.cloudflare.com|
 AllowUsbStorage=true
 AvailableSoftware=debuggers/ddd|debuggers/gdb|debuggers/valgrind|debuggers/visualvm|internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/python3|langs/ruby|tools/byobu|tools/konsole|tools/make|programming/atom|programming/codeblocks|programming/eclipse|programming/emacs|programming/geany|programming/joe|programming/kate|programming/kdevelop|programming/neovim|programming/sublime|programming/gvim|programming/vim|programming/vscode|programming/vsc-cpp-compile-run|programming/vsc-cpptools|programming/vsc-makefile-tools|
 Bookmarks={CPC-UAEH^https://cpcjudge.com/}
-Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/xpocet2.jpg
-WallpaperSha256=285586b23f0fa17610cae296dec4944fb017dcc06341395c10709a5a9b83f9e6
+Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/Oto%C3%B1oCPC.png
+WallpaperSha256=d458d2b8c8088f417064a470274eede75913c91dd087f90e27e5e68a3c15f7df
 
 [Event-Times]
-2026-11-09T20:00:00 2026-11-09T23:00:00
+2026-12-07T08:40:00 2026-12-07T17:30:00
+2026-12-08T08:40:00 2026-12-08T17:30:00
+2026-12-09T08:40:00 2026-12-09T17:30:00
+2026-12-10T08:40:00 2026-12-10T17:30:00
 
 [Contest-Times]
-2026-11-10T09:50:00 2026-11-10T14:00:00
+2026-12-07T12:20:00 2026-12-07T15:15:00
+2026-12-09T11:50:00 2026-12-09T14:45:00
+2026-12-11T08:30:00 2026-12-11T17:00:00
