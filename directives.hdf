@@ -21,6 +21,8 @@ AvailableSoftware=debuggers/ddd|debuggers/gdb|debuggers/valgrind|debuggers/visua
 Bookmarks={Server^https://cpcjudge.com/}|{omegaUp^https://omegaup.com/}|{MOJ^https://icpc-latam-br-fp-2026.moj.naquadah.com.br}|{BOCA^https://boca.icpcmexico.org}|{Helium^https://contest.helium.icpcmexico.org/codefem-2026}
 Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/Oto%C3%B1oCPC.png
 WallpaperSha256=d458d2b8c8088f417064a470274eede75913c91dd087f90e27e5e68a3c15f7df
+Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/Oto%C3%B1oCPC.png
+WallpaperSha256=d458d2b8c8088f417064a470274eede75913c91dd087f90e27e5e68a3c15f7df
 
 [Contest]
 AllowedWebsites=cdnjs.cloudflare.com|cpcjudge.com|maxcdn.bootstrapcdn.com|samhebert.net|cdnjs.cloudflare.com|ide.usaco.guide|www.onlinegdb.com|es.cppreference.com|static.cloudflareinsights.com|assets.onedollarstats.com|www.googletagmanager.com|github.com/cpinitiative/ide/|challenges.cloudflare.com|
@@ -29,12 +31,6 @@ AvailableSoftware=debuggers/ddd|debuggers/gdb|debuggers/valgrind|debuggers/visua
 Bookmarks={CPC-UAEH^https://cpcjudge.com/}
 Wallpaper=https://raw.githubusercontent.com/ChristopherRDZ/directives/refs/heads/main/Oto%C3%B1oCPC.png
 WallpaperSha256=d458d2b8c8088f417064a470274eede75913c91dd087f90e27e5e68a3c15f7df
-
-[Event-Times]
-2026-12-07T08:40:00 2026-12-07T17:30:00
-2026-12-08T08:40:00 2026-12-08T17:30:00
-2026-12-09T08:40:00 2026-12-09T17:30:00
-2026-12-10T08:40:00 2026-12-10T17:30:00
 
 [Contest-Times]
 2026-12-07T12:20:00 2026-12-07T15:15:00
